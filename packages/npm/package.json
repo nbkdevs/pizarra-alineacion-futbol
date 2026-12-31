@@ -1,0 +1,30 @@
+{
+  "name": "pizarra-alineacion-futbol",
+  "version": "1.0.0",
+  "description": "Validador y analizador táctico de alineaciones de fútbol 11 (4-3-3, 4-4-2, 3-5-2, 4-2-3-1, 5-3-2, 3-4-3) con diagrama ASCII.",
+  "main": "index.js",
+  "bin": {
+    "pizarra-alineacion": "cli.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "futbol",
+    "alineacion",
+    "tactica",
+    "formacion",
+    "futbol-11",
+    "espanol"
+  ],
+  "author": "Futbol 11 Tools",
+  "license": "MIT",
+  "homepage": "https://futbol11.es/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nbkdevs/pizarra-alineacion-futbol.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

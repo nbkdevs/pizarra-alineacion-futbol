@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pizarra-alineacion-futbol"
+version = "1.0.0"
+description = "Validador y analizador táctico de alineaciones de fútbol 11 con diagrama ASCII en español."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Futbol 11 Tools"}]
+keywords = ["futbol", "alineacion", "tactica", "formacion", "futbol11"]
+
+[project.urls]
+Homepage = "https://futbol11.es/"
+Repository = "https://github.com/nbkdevs/pizarra-alineacion-futbol"
+
+[project.scripts]
+pizarra-alineacion = "pizarra_alineacion_futbol.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,13 @@
+"use strict";
+const assert = require("assert");
+const { analizarAlineacion, dibujarCampo, listarSistemas } = require("./index");
+assert.strictEqual(listarSistemas().length, 6);
+const r1 = analizarAlineacion("4-3-3", [29, 25, 28, 24, 26, 27, 23, 22, 25, 21, 24]);
+assert.strictEqual(r1.totalJugadores, 11);
+assert.strictEqual(r1.defensas, 4);
+assert.ok(r1.indiceEquilibrio >= 50 && r1.indiceEquilibrio <= 100);
+const campo = dibujarCampo("4-4-2");
+assert.ok(campo.includes("[POR1]") && campo.includes("[DEF4]") && campo.includes("[DEL2]"));
+assert.throws(() => analizarAlineacion("2-2-6"), /Sistema no soportado/);
+assert.throws(() => analizarAlineacion("4-3-3", [25, 26]), /Se esperaban 11 edades/);
+console.log("pizarra-alineacion-futbol npm tests: OK");
